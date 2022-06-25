@@ -38,4 +38,6 @@ For these reasons, favor the declarative programming style.
 
 ## Comments
 
-Usually, single line comments are unnecessary. The code should be readable and the naming of the functions/variables should reflect what the code is doing. A lot of people call it "self documenting", but I don't agree. Documentation is specific to a language: JSDoc, Doxygen, etc. and generated documentation/hinting. Its a language-specific thing. Every library should have its own extensive documentation and examples.
+Usually, single line comments are unnecessary. The code should be readable and the naming of the functions/variables should reflect what the code is doing. You should only really comment when you are using a "hack" to go around some API flaws.
+
+Some people call it "self documenting", but I don't agree. Documentation is specific to a language: JSDoc, Doxygen, etc. and generated documentation/hinting. Its a language-specific thing. Every library should have its own extensive documentation and examples.
